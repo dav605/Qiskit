@@ -1,7 +1,7 @@
 # Quantum Computing with Qiskit
 
 A beginner-friendly collection of Qiskit notebooks for learning the fundamentals of quantum computing.
-This repository introduces quantum circuits, single-qubit gates, multi-qubit gates, circuit drawing, Qiskit's little-endian qubit ordering, running a first simulation, statevectors and operators, `SparsePauliOp`, visualization, parameterized quantum circuits, circuit building blocks, Qiskit primitives, mid-circuit measurement with classical controls, and the Qiskit circuit library through short, hands-on Jupyter notebooks, along with a practice set to test your understanding.
+This repository introduces quantum circuits, single-qubit gates, multi-qubit gates, circuit drawing, Qiskit's little-endian qubit ordering, running a first simulation, statevectors and operators, `SparsePauliOp`, visualization, parameterized quantum circuits, circuit building blocks, Qiskit primitives, mid-circuit measurement with classical controls, and the Qiskit circuit library through short, hands-on Jupyter notebooks, along with practice sets to test your understanding.
 No prior quantum computing experience is required, only a basic familiarity with Python.
 
 ## 📚 Contents
@@ -18,6 +18,7 @@ No prior quantum computing experience is required, only a basic familiarity with
 | Statevector_and_operators.ipynb | Introduction to statevectors and operators in Qiskit |
 | Sparse_pauli_op.ipynb | Introduction to `SparsePauliOp` in Qiskit |
 | Visualization.ipynb | Introduction to visualizing quantum states and results in Qiskit |
+| Practice_set_2.ipynb | Practice problems covering statevectors and operators, `SparsePauliOp`, and visualization |
 | Parameterized_Quantum_Circuits.ipynb | Introduction to parameterized quantum circuits in Qiskit |
 | building_blocks.ipynb | Introduction to building blocks for quantum circuits in Qiskit |
 | primitives.ipynb | Introduction to Qiskit primitives |
@@ -64,6 +65,9 @@ No prior quantum computing experience is required, only a basic familiarity with
 
 **Visualization.ipynb**
 - Visualizing quantum states and results in Qiskit
+
+**Practice_set_2.ipynb**
+- Practice problems on `Statevector_and_operators.ipynb`, `Sparse_pauli_op.ipynb`, and `Visualization.ipynb`
 
 **Parameterized_Quantum_Circuits.ipynb**
 - Building quantum circuits with parameters in Qiskit
@@ -116,4 +120,4 @@ pip install jupyter
 
 3. Open a notebook from the file browser and run the cells in order.
 
-We recommend following the notebooks in this order: `Quantum_circuit.ipynb`, then `Single_qubit_gates.ipynb`, `Multiple_qubit_gate.ipynb`, `Drawing_circuits.ipynb`, `Little_Endian.ipynb`, `Practice_set1.ipynb`, `First_simulation.ipynb`, `Statevector_and_operators.ipynb`, `Sparse_pauli_op.ipynb`, `Visualization.ipynb`, `Parameterized_Quantum_Circuits.ipynb`, `building_blocks.ipynb`, `primitives.ipynb`, `Mid_circuit_measurement.ipynb`, and `Circuit_library.ipynb`.
+We recommend following the notebooks in this order: `Quantum_circuit.ipynb`, then `Single_qubit_gates.ipynb`, `Multiple_qubit_gate.ipynb`, `Drawing_circuits.ipynb`, `Little_Endian.ipynb`, `Practice_set1.ipynb`, `First_simulation.ipynb`, `Statevector_and_operators.ipynb`, `Sparse_pauli_op.ipynb`, `Visualization.ipynb`, `Practice_set_2.ipynb`, `Parameterized_Quantum_Circuits.ipynb`, `building_blocks.ipynb`, `primitives.ipynb`, `Mid_circuit_measurement.ipynb`, and `Circuit_library.ipynb`.
