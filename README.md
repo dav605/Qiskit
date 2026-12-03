@@ -22,6 +22,7 @@ No prior quantum computing experience is required, only a basic familiarity with
 | Parameterized_Quantum_Circuits.ipynb | Introduction to parameterized quantum circuits in Qiskit |
 | building_blocks.ipynb | Introduction to building blocks for quantum circuits in Qiskit |
 | primitives.ipynb | Introduction to Qiskit primitives |
+| Practice_set_3.ipynb | Practice problems covering parameterized quantum circuits, building blocks, and primitives |
 | Mid_circuit_measurement.ipynb | Introduction to mid-circuit measurement and classical controls in Qiskit |
 | Circuit_library.ipynb | Introduction to the Qiskit circuit library, including `QFT`, `EfficientSU2`, `RealAmplitudes`, `TwoLocal`, and `PauliEvolutionGate` |
 
@@ -78,6 +79,9 @@ No prior quantum computing experience is required, only a basic familiarity with
 **primitives.ipynb**
 - Working with Qiskit primitives
 
+**Practice_set_3.ipynb**
+- Practice problems on `Parameterized_Quantum_Circuits.ipynb`, `building_blocks.ipynb`, and `primitives.ipynb`
+
 **Mid_circuit_measurement.ipynb**
 - Measuring qubits in the middle of a circuit
 - Using classical controls in Qiskit
@@ -120,4 +124,4 @@ pip install jupyter
 
 3. Open a notebook from the file browser and run the cells in order.
 
-We recommend following the notebooks in this order: `Quantum_circuit.ipynb`, then `Single_qubit_gates.ipynb`, `Multiple_qubit_gate.ipynb`, `Drawing_circuits.ipynb`, `Little_Endian.ipynb`, `Practice_set1.ipynb`, `First_simulation.ipynb`, `Statevector_and_operators.ipynb`, `Sparse_pauli_op.ipynb`, `Visualization.ipynb`, `Practice_set_2.ipynb`, `Parameterized_Quantum_Circuits.ipynb`, `building_blocks.ipynb`, `primitives.ipynb`, `Mid_circuit_measurement.ipynb`, and `Circuit_library.ipynb`.
+We recommend following the notebooks in this order: `Quantum_circuit.ipynb`, then `Single_qubit_gates.ipynb`, `Multiple_qubit_gate.ipynb`, `Drawing_circuits.ipynb`, `Little_Endian.ipynb`, `Practice_set1.ipynb`, `First_simulation.ipynb`, `Statevector_and_operators.ipynb`, `Sparse_pauli_op.ipynb`, `Visualization.ipynb`, `Practice_set_2.ipynb`, `Parameterized_Quantum_Circuits.ipynb`, `building_blocks.ipynb`, `primitives.ipynb`, `Practice_set_3.ipynb`, `Mid_circuit_measurement.ipynb`, and `Circuit_library.ipynb`.
